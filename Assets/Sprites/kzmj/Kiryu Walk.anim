@@ -20,6 +20,8 @@ AnimationClip:
   m_PPtrCurves:
   - serializedVersion: 2
     curve:
+    - time: 0
+      value: {fileID: 1806508994394260341, guid: 53516257915e30b41846a5d806c6aa88, type: 3}
     - time: 0.083333336
       value: {fileID: 1806508994394260341, guid: 53516257915e30b41846a5d806c6aa88, type: 3}
     - time: 0.16666667
@@ -49,6 +51,7 @@ AnimationClip:
       isSerializeReferenceCurve: 0
       metaData: 0
     pptrCurveMapping:
+    - {fileID: 1806508994394260341, guid: 53516257915e30b41846a5d806c6aa88, type: 3}
     - {fileID: 1806508994394260341, guid: 53516257915e30b41846a5d806c6aa88, type: 3}
     - {fileID: 4672585320453015461, guid: f9e4d47ee959e7c459a94841215c1ebc, type: 3}
     - {fileID: 1806508994394260341, guid: 53516257915e30b41846a5d806c6aa88, type: 3}
