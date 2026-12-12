@@ -25,7 +25,7 @@ public class MajiMovement : MonoBehaviour
             transform.position = Vector2.MoveTowards(transform.position, patrolPoints[0].position, moveSpeed * Time.deltaTime);
             if (Vector2.Distance(transform.position, patrolPoints[0].position) < .2f)
             {
-                transform.localScale = new Vector3(-3, 3, 3);
+                transform.localScale = new Vector3(-1, 1, 1);
                 patrolDestination = 1;
                 Debug.Log("patrolDestination is 1!");
             }
@@ -37,11 +37,12 @@ public class MajiMovement : MonoBehaviour
                 transform.position = Vector2.MoveTowards(transform.position, patrolPoints[1].position, moveSpeed * Time.deltaTime);
                 if (Vector2.Distance(transform.position, patrolPoints[1].position) < .2f)
                 {
-                    transform.localScale = new Vector3(3, 3, 3);
+                    transform.localScale = new Vector3(1, 1, 1);
                     patrolDestination = 0;
                     Debug.Log("patrolDestination is 0!");
                 }
             }
+        Debug.Log(Vector2.Distance(transform.position, patrolPoints[0].position));
         
     }
     
