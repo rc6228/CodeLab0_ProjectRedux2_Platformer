@@ -4,15 +4,19 @@ using UnityEngine;
 public class MajimaStomp : MonoBehaviour
 {
     public FlashImage imageSmoochie;
-   private void OnCollisionEnter2D(Collision2D collision)
+    public AudioSource audioSource;
+    public AudioClip soundClip;
+
+    private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.tag == "Weak Point")
+        if (collision.gameObject.tag == ("Weak Point"))
         {
-            if (imageSmoochie, != null)
+            if (imageSmoochie != null)
             {
                 imageSmoochie.TriggerImage();
+                audioSource.PlayOneShot(soundClip);
             }
-
+            
             Destroy(collision.gameObject);
         }
     }

@@ -1,16 +1,26 @@
 using UnityEngine;
+using System.Collections;
 
 public class FlashImage : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+   
+    public GameObject popupImage; 
+    private Coroutine displayCoroutine;
+    
+    public void TriggerImage()
     {
-        
+        if (displayCoroutine != null)
+        {
+            StopCoroutine(displayCoroutine);
+        }
+
+        displayCoroutine = StartCoroutine(ShowImageRoutine());
     }
 
-    // Update is called once per frame
-    void Update()
+    private IEnumerator ShowImageRoutine()
     {
-        
+        popupImage.SetActive(true);
+        yield return new WaitForSeconds(1f); 
+        popupImage.SetActive(false);
     }
 }
