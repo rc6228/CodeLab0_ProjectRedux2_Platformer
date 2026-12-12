@@ -27,6 +27,7 @@ public class MajiMovement : MonoBehaviour
             {
                 transform.localScale = new Vector3(-3, 3, 3);
                 patrolDestination = 1;
+                Debug.Log("patrolDestination is 1!");
             }
 
         }
@@ -38,6 +39,7 @@ public class MajiMovement : MonoBehaviour
                 {
                     transform.localScale = new Vector3(3, 3, 3);
                     patrolDestination = 0;
+                    Debug.Log("patrolDestination is 0!");
                 }
             }
         

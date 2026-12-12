@@ -2,14 +2,14 @@ using UnityEngine;
 
 public class vendingmachine : MonoBehaviour
 {
-    public UIWin winManager;
+    public GameManager gameManager;
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
       
         if (collision.CompareTag("Player"))
         {
-            winManager.TriggerWin();
+            gameManager.TriggerNextLevel();
         }
     }
 }
